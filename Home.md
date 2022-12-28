@@ -3,3 +3,4 @@
 ### 2. ["Secure credential storage failed to load" on non-desktop environment](https://github.com/twilio/twilio-cli/wiki/%22Secure-credential-storage-failed-to-load%22-on-non-desktop-environment)
 ### 3. [Multi-Line Commands with "" don't work in Powershell](https://github.com/twilio/twilio-cli/wiki/Multi-Line-Commands-with-%22%5C%22-don't-work-in-Powershell)
 ### 4. [Non deterministic behaviour of test cases in different terminals](https://github.com/twilio/twilio-cli/wiki/Non-deterministic-behaviour-of-test-cases-in-different-terminals)
+### 5. [Unable to login and receiving the following error "unable to get local issuer certificate"](https://github.com/twilio/twilio-cli/wiki/Unable-to-login-and-receiving-the-following-error-%22unable-to-get-local-issuer-certificate%22)
